@@ -18,6 +18,8 @@ results were seen, the same as for C1 and every other C2 method:
          if it is faster (lowest train + inference time among those).
   fast = lowest train + inference time among configs with mean accuracy
          >= best - 2 pp.
+The rule runs over fine-tuning configs only: the head-only controls in configs.CONTROLS
+(no backbone weight trains) are ranked for reference but never picked.
 """
 import argparse
 import os
@@ -138,7 +140,10 @@ def main(argv=None):
         raise SystemExit("no complete configs found")
     pd.set_option("display.width", 120)
     print(s.sort_values("acc_mean", ascending=False).head(a.top).round(4).to_string())
-    best, fast = select(s)
+    candidates = s[~s.index.isin(configs.CONTROLS)]
+    if candidates.empty:
+        raise SystemExit("only controls are complete: nothing to select")
+    best, fast = select(candidates)
     for name, cid in (("best", best), ("fast", fast)):
         r = s.loc[cid]
         print(f"{name}: {cid}  acc {r.acc_mean:.4f} +/- {r.acc_std:.4f}  time {r.time_mean:.2f}s")

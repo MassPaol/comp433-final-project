@@ -120,10 +120,40 @@ STAGES["s3"] = {
     "s3_dp": cfg(S3_BASE, drop_path=0.1),
 }
 
+# ---- S4: scale and cost ------------------------------------------------------
+# S3 result (T4, 2 reps, vs s2_last4_lplr 99.39): nothing on top of LP-FT clears noise. LP strength,
+# 20 epochs, LR 3e-5, flip, flip + crop, RandAugment, mixup, label smoothing, drop-path all land at
+# 99.21-99.37 (all within 0.2 pp). Label smoothing and mixup raise val NLL 4-5x. The control matters
+# most: LP alone (logistic regression on frozen features, no fine-tuning) is 99.23 in 0.54 s, the same
+# as Massimo's frozen `fast`. Fine-tuning after it adds +0.16 pp (4/5, Wilcoxon p = 0.38) and cuts val
+# NLL 0.160 -> 0.024, and on dog-deer LP alone is slightly better (98.57 vs 98.29). The curves peak at
+# epoch 3-5 (last4 99.46 at e5, full 99.60 at e3-4) and drift down after.
+# Head-only configs (`unfreeze="head"`) are controls, not fine-tuning candidates: select.py ranks them
+# but leaves them out of best / fast (see CONTROLS below).
+# -> S4: 5 epochs; the frozen first blocks cached (cache_prefix; exact same model, it only skips
+#    recomputing frozen activations); depth again at 5 epochs for the fast pick; flip TTA; the
+#    recipe on ViT-S and ViT-B, each with its own LP-only control.
+S4_BASE = cfg(S3_BASE, epochs=5, cache_prefix=True)
+
+STAGES["s4"] = {
+    "s4_last4_e10": cfg(S3_BASE, cache_prefix=True),  # = s2_last4_lplr, cached: the time saving
+    "s4_last4": S4_BASE,
+    "s4_last2": cfg(S4_BASE, unfreeze="last2"),
+    "s4_last1": cfg(S4_BASE, unfreeze="last1"),
+    "s4_last4_tta": cfg(S4_BASE, tta_flip=True),
+    "s4_full": cfg(S3_BASE, unfreeze="full", epochs=5),
+    **{f"s4_{b}_last4": cfg(S4_BASE, backbone=b) for b in ["vits", "vitb"]},
+    **{f"s4_{b}_lp_only": cfg(STAGES["s3"]["s3_lp_only"], backbone=b) for b in ["vits", "vitb"]},
+}
+
 # Independent training runs per (config, seed) on the tuning seeds.
-STAGE_REPS = {"s0": 2, "s1": 2, "s2": 2, "s3": 2}
+STAGE_REPS = {"s0": 2, "s1": 2, "s2": 2, "s3": 2, "s4": 2}
 # Configs whose per-epoch curves (curves.py, tuning seeds only) are recorded.
 CURVE_CONFIGS = ["s0_full", "s0_full_fc", "s2_last4_lplr", "s2_full_lplr"]
+# Configs that train no backbone weight (head only): reference points for "what fine-tuning adds",
+# ranked by select.py but never picked as best / fast.
+CONTROLS = sorted(cid for stage in STAGES.values() for cid, kw in stage.items()
+                  if kw["unfreeze"] == "head")
 
 
 # ---- Final configs (report seeds) -------------------------------------------
