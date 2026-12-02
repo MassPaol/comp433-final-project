@@ -71,8 +71,33 @@ STAGES["s1"] = {
     for d in S1_DEPTHS for lr in S1_LR_BACKBONE
 }
 
+# ---- S2: LP-FT and LR structure ----------------------------------------------
+# S1 result (T4, 2 reps, vs s0_head 98.76): last4 lr1e-4 98.97 (+0.21, 4/5, fewest errors, lowest
+# NLL); last2 lr1e-4 98.89; full lr3e-5 / 1e-5 98.83; full lr1e-4 98.46. Partial fine-tuning at a low
+# backbone LR is WORSE than the head alone (last1 lr1e-5: -0.71, 0/5) and has a higher train loss
+# than s0_head: S1's warmup + cosine and wd 0.05 leave the head undertrained, compared with s0_head's
+# constant 1e-3. -> S2 measures that confound (head only under the S1 schedule), removes it with
+# LP-FT (the head starts trained, then head and backbone fine-tune at the same LR, as in Kumar et
+# al. 2022), tries layer-wise LR decay on the full model, and checks length, batch size and a
+# stronger head LR on the best S1 config.
+S2_LAST4 = cfg(S1_BASE, unfreeze="last4", lr_backbone=1e-4)
+S2_FULL = cfg(S1_BASE, unfreeze="full", lr_backbone=3e-5)
+
+STAGES["s2"] = {
+    "s2_head_cos": cfg(S1_BASE, unfreeze="head"),
+    **{f"s2_{name}_lp{lp}": cfg(base, lp=lp, lr_head=base["lr_backbone"])
+       for name, base in [("last4", S2_LAST4), ("full", S2_FULL)] for lp in ["lr", "sgd"]},
+    **{f"s2_full_llrd{d:g}": cfg(S1_BASE, unfreeze="full", lr_backbone=1e-4, llrd=d)
+       for d in [0.65, 0.75, 0.9]},
+    "s2_last4_e5": cfg(S2_LAST4, epochs=5),
+    "s2_last4_e20": cfg(S2_LAST4, epochs=20),
+    "s2_last4_bs16": cfg(S2_LAST4, batch_size=16),
+    "s2_last4_bs100": cfg(S2_LAST4, batch_size=100),
+    "s2_last4_head3e-3": cfg(S2_LAST4, lr_head=3e-3),
+}
+
 # Independent training runs per (config, seed) on the tuning seeds.
-STAGE_REPS = {"s0": 2, "s1": 2}
+STAGE_REPS = {"s0": 2, "s1": 2, "s2": 2}
 # Configs whose per-epoch curves (curves.py, tuning seeds only) are recorded.
 CURVE_CONFIGS = ["s0_full", "s0_full_fc"]
 
