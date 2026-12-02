@@ -140,6 +140,8 @@ def main(argv=None):
         raise SystemExit("no complete configs found")
     pd.set_option("display.width", 120)
     print(s.sort_values("acc_mean", ascending=False).head(a.top).round(4).to_string())
+    if a.seeds == "report":  # selection happens on the tuning seeds only
+        return
     candidates = s[~s.index.isin(configs.CONTROLS)]
     if candidates.empty:
         raise SystemExit("only controls are complete: nothing to select")

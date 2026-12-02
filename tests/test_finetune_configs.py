@@ -78,4 +78,5 @@ def test_runner_writes_rows_and_diagnostics_and_resumes(tmp_path, monkeypatch):
 def test_controls_are_head_only_and_left_out_of_selection():
     assert "s3_lp_only" in configs.CONTROLS and "s0_head" in configs.CONTROLS
     assert all(configs.get(cid)["unfreeze"] == "head" for cid in configs.CONTROLS)
-    assert not set(configs.CONTROLS) & set(configs.FINAL_SOURCE.values())
+    assert configs.FINAL_SOURCE["best"] not in configs.CONTROLS
+    assert configs.FINAL_SOURCE["fast"] not in configs.CONTROLS

@@ -167,8 +167,21 @@ STAGES["s5"] = {
     "s5_vits_last1": cfg(STAGES["s4"]["s4_last1"], backbone="vits"),
 }
 
+# ---- S6: the one missing control -------------------------------------------
+# S5 result (T4, 2 reps): the whole image helps ViT-S only (LP -> last 4: 99.54 -> 99.70, +0.16, 3/0,
+# dog-deer +0.57; now the top config), not ViT-Ti last 1 (-0.10) or ViT-B last 4 (-0.06): the same
+# pattern as Massimo's frozen features (+0.26 / -0.06 / -0.06). last 1 at 10 epochs = 5 epochs
+# (-0.01); ViT-S last 1 = ViT-S last 4 (99.54, 1.39 s). Rule over fine-tuning configs: top =
+# s5_vits_last4_crop1 (99.70); best = fast = s4_last1 (99.39, 0.58 s, the fastest within 0.5 pp).
+# -> the report run measures LP-FT against LP only at each size with the same preprocessing, so ViT-S
+#    needs an LP-only control on the whole image. Not a candidate (head only): run on the tuning seeds
+#    too so it sits next to Massimo's frozen ViT-S best (99.77, also the whole image).
+STAGES["s6"] = {
+    "s6_vits_lp_only_crop1": cfg(STAGES["s4"]["s4_vits_lp_only"], crop_pct=1.0),
+}
+
 # Independent training runs per (config, seed) on the tuning seeds.
-STAGE_REPS = {"s0": 2, "s1": 2, "s2": 2, "s3": 2, "s4": 2, "s5": 2}
+STAGE_REPS = {"s0": 2, "s1": 2, "s2": 2, "s3": 2, "s4": 2, "s5": 2, "s6": 2}
 # Configs whose per-epoch curves (curves.py, tuning seeds only) are recorded.
 CURVE_CONFIGS = ["s0_full", "s0_full_fc", "s2_last4_lplr", "s2_full_lplr"]
 # Configs that train no backbone weight (head only): reference points for "what fine-tuning adds",
@@ -178,8 +191,26 @@ CONTROLS = sorted(cid for stage in STAGES.values() for cid, kw in stage.items()
 
 
 # ---- Final configs (report seeds) -------------------------------------------
-# Filled in after S4 by select.py with the team rule (common.sweep.select).
-FINAL_SOURCE = {}
+# best / fast: `python -m c2.finetune.select --hw colab-t4` over every fine-tuning config of S0-S5
+# (T4, 2 reps; head-only controls excluded) with the team rule (common.sweep.select):
+#   top:  s5_vits_last4_crop1  99.70 +/- 0.35  1.63 s
+#   best: s4_last1             99.39 +/- 0.40  0.58 s  (fastest within 0.5 pp of top)
+#   fast: s4_last1             (nothing faster is within 2 pp of best: best = fast)
+# Both names run, so this method has `best` and `fast` rows like every other method.
+# naive_full: the S0 naive full fine-tune, the "what the recipe is worth" anchor (fixed at S0).
+# Per backbone size, the best LP-FT config on the tuning seeds and its LP-only control with the same
+# preprocessing, so "what fine-tuning adds" and "fine-tuned vs Massimo's frozen" are measured on the
+# report seeds at every size (ViT-Ti's LP-FT config is `best`).
+FINAL_SOURCE = {
+    "best": "s4_last1",
+    "fast": "s4_last1",
+    "naive_full": "s0_full",
+    "lp_vitti": "s3_lp_only",
+    "lpft_vits": "s5_vits_last4_crop1",
+    "lp_vits": "s6_vits_lp_only_crop1",
+    "lpft_vitb": "s4_vitb_last4",
+    "lp_vitb": "s4_vitb_lp_only",
+}
 FINAL = {name: None for name in FINAL_SOURCE}
 
 
