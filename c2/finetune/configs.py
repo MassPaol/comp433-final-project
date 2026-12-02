@@ -96,10 +96,34 @@ STAGES["s2"] = {
     "s2_last4_head3e-3": cfg(S2_LAST4, lr_head=3e-3),
 }
 
+# ---- S3: LP-FT knobs, and augmentation / regularization one at a time ----------
+# S2 result (T4, 2 reps, vs s0_head 98.76): LP by logistic regression then fine-tuning works:
+# full 99.44 (+0.69, 5/5), last4 99.39 (+0.63, 5/5), +1.0-1.1 pp on dog-deer, errors 39-43 vs 87.
+# LP by 10 AdamW epochs does not (+0.19 last4, -0.24 full). The S1 confound is confirmed (head only
+# under the S1 schedule: -0.81). LLRD 0.75 ~ last4. Full batch -2.53, 5 epochs -0.26.
+# Selection now: best = s2_last4_lplr (99.39, 1.32 s), fast = s2_last4_e5 (98.50, 0.89 s).
+# -> S3 on base s2_last4_lplr: LP alone (0 epochs; how much the fine-tuning itself adds), LP
+#    strength, length, LR; then each augmentation / regularization alone.
+S3_BASE = STAGES["s2"]["s2_last4_lplr"]
+
+STAGES["s3"] = {
+    "s3_lp_only": cfg(S3_BASE, unfreeze="head", epochs=0),
+    "s3_lpC0.1": cfg(S3_BASE, lp_C=0.1),
+    "s3_lpC1": cfg(S3_BASE, lp_C=1.0),
+    "s3_e20": cfg(S3_BASE, epochs=20),
+    "s3_lr3e-5": cfg(S3_BASE, lr_head=3e-5, lr_backbone=3e-5),
+    "s3_flip": cfg(S3_BASE, aug={"flip": True}),
+    "s3_flipcrop": cfg(S3_BASE, aug={"flip": True, "crop": 4}),
+    "s3_ra": cfg(S3_BASE, aug={"randaugment": {"n": 2, "m": 9}}),
+    "s3_mixup": cfg(S3_BASE, aug={"mixup": 1.0}),
+    "s3_ls": cfg(S3_BASE, label_smoothing=0.1),
+    "s3_dp": cfg(S3_BASE, drop_path=0.1),
+}
+
 # Independent training runs per (config, seed) on the tuning seeds.
-STAGE_REPS = {"s0": 2, "s1": 2, "s2": 2}
+STAGE_REPS = {"s0": 2, "s1": 2, "s2": 2, "s3": 2}
 # Configs whose per-epoch curves (curves.py, tuning seeds only) are recorded.
-CURVE_CONFIGS = ["s0_full", "s0_full_fc"]
+CURVE_CONFIGS = ["s0_full", "s0_full_fc", "s2_last4_lplr", "s2_full_lplr"]
 
 
 # ---- Final configs (report seeds) -------------------------------------------
