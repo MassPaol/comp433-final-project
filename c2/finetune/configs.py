@@ -146,8 +146,29 @@ STAGES["s4"] = {
     **{f"s4_{b}_lp_only": cfg(STAGES["s3"]["s3_lp_only"], backbone=b) for b in ["vits", "vitb"]},
 }
 
+# ---- S5: whole image, and the last checks before the report run ---------------
+# S4 result (T4, 2 reps, vs s2_last4_lplr 99.39 / 1.32 s): the cached prefix gives the identical
+# model (99.39, same per-seed numbers) in 1.04 s. 5 epochs hurt last 4 (99.29, dog-deer -0.50) and
+# full (99.00, 0/5): the curves' epoch-5 peak was under a 10-epoch cosine, and a 5-epoch cosine is a
+# different schedule. last 1 at 5 epochs holds (99.39, 0.58 s, dog-deer 98.64); last 2 99.36. Flip
+# TTA +0.02 (nothing). Scale: ViT-S LP-FT 99.54 vs its LP only 99.46 (+0.08); ViT-B LP-FT 99.59 vs
+# LP only 99.69 (-0.10). On dog-deer LP only beats LP-FT at every size. Our LP-only numbers equal
+# Massimo's LR C=0.01 at each size (99.23 / 99.46 / 99.69), but his frozen best (ViT-S, 99.77)
+# feeds the whole image (crop_pct 1.0: no center crop of the upsampled 32 px image), and that is
+# where his last +0.3 pp came from.
+# Rule over fine-tuning configs: best = fast = s4_last1 (everything is within 0.5 pp of the top).
+# -> S5: the whole image on the three LP-FT candidates (one per size), last 1 at 10 epochs, and a
+#    cheap ViT-S variant (last 1).
+STAGES["s5"] = {
+    "s5_last1_crop1": cfg(STAGES["s4"]["s4_last1"], crop_pct=1.0),
+    "s5_vits_last4_crop1": cfg(STAGES["s4"]["s4_vits_last4"], crop_pct=1.0),
+    "s5_vitb_last4_crop1": cfg(STAGES["s4"]["s4_vitb_last4"], crop_pct=1.0),
+    "s5_last1_e10": cfg(STAGES["s4"]["s4_last1"], epochs=10),
+    "s5_vits_last1": cfg(STAGES["s4"]["s4_last1"], backbone="vits"),
+}
+
 # Independent training runs per (config, seed) on the tuning seeds.
-STAGE_REPS = {"s0": 2, "s1": 2, "s2": 2, "s3": 2, "s4": 2}
+STAGE_REPS = {"s0": 2, "s1": 2, "s2": 2, "s3": 2, "s4": 2, "s5": 2}
 # Configs whose per-epoch curves (curves.py, tuning seeds only) are recorded.
 CURVE_CONFIGS = ["s0_full", "s0_full_fc", "s2_last4_lplr", "s2_full_lplr"]
 # Configs that train no backbone weight (head only): reference points for "what fine-tuning adds",
