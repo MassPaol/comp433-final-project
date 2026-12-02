@@ -53,8 +53,26 @@ STAGES = {
     },
 }
 
+
+# ---- S1: unfreezing depth x backbone learning rate ----------------------------
+# S0 result (T4, 2 reps): head 98.76 ± 0.86 (1.0 s); naive full fine-tune 98.34 (-0.41 pp vs head,
+# 1/5 wins, most of it on dog-deer: 22 / 32 errors vs 16 / 22); full + flip + crop 98.21 (-0.13 vs
+# full). Full fine-tuning fits the 100 images within 3 epochs and val acc is flat after that.
+# Likely cause (Kumar et al. 2022): the random head's early gradients distort the features while the
+# backbone trains at the same LR. -> S1 separates the LRs: head at the testbed's 1e-3, backbone
+# 10-100x lower, and varies how many of the last blocks train (`s0_head` is the 0-block point).
+# No augmentation: flip + crop did not help in S0 (it comes back in S3). 10 epochs, as in S0.
+S1_DEPTHS = ["last1", "last2", "last4", "full"]
+S1_LR_BACKBONE = [1e-5, 3e-5, 1e-4]
+S1_BASE = cfg(FULL, lr_head=1e-3)
+
+STAGES["s1"] = {
+    f"s1_{d}_lr{lr:g}": cfg(S1_BASE, unfreeze=d, lr_backbone=lr)
+    for d in S1_DEPTHS for lr in S1_LR_BACKBONE
+}
+
 # Independent training runs per (config, seed) on the tuning seeds.
-STAGE_REPS = {"s0": 2}
+STAGE_REPS = {"s0": 2, "s1": 2}
 # Configs whose per-epoch curves (curves.py, tuning seeds only) are recorded.
 CURVE_CONFIGS = ["s0_full", "s0_full_fc"]
 
