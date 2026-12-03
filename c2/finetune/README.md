@@ -102,8 +102,8 @@ per pair.
 
 ## Configs
 `best` and `fast` were chosen by the team rule (`python -m c2.finetune.select --hw colab-t4`) over every
-fine-tuning config on the tuning seeds. They run once on report seeds 10–19 on a Colab T4. Every tuning
-config was within 0.5 pp of the top one (ViT-S, 99.70%), so the rule picked the fastest config for both:
+fine-tuning config on the tuning seeds. They run once on report seeds 10–19 on a Colab T4. The fastest
+fine-tuning config was also within 0.5 pp of the top one (ViT-S, 99.70%), so the rule picked it for both:
 `best` = `fast`.
 
 The per-size rows were also fixed on the tuning seeds, before the report run: the top LP-FT config at
