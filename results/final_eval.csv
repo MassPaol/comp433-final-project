@@ -1,0 +1,201 @@
+challenge,role,person,method,config_id,instance,class_pair,test_acc,train_time_s,infer_time_s,n_test,n_trainable_params,notes
+c1,best,ryan,cnn,best,1,dog-ship,0.934,28.777505193000025,0.12706891099998074,2000,23826,hw=colab-t4
+c1,best,ryan,cnn,best,2,bird-airplane,0.8455,28.974839266000004,0.044120900999985224,2000,23826,hw=colab-t4
+c1,best,ryan,cnn,best,3,deer-frog,0.813,28.973886920999973,0.04550207400001227,2000,23826,hw=colab-t4
+c1,best,ryan,cnn,best,4,ship-dog,0.939,28.629416590999995,0.04161633600000414,2000,23826,hw=colab-t4
+c1,best,ryan,cnn,best,5,truck-horse,0.891,28.484666483000012,0.04298459199998206,2000,23826,hw=colab-t4
+c1,best,ryan,cnn,best,6,deer-bird,0.722,28.530304855999987,0.041658881000103065,2000,23826,hw=colab-t4
+c1,best,ryan,cnn,best,7,cat-deer,0.771,29.07564374100002,0.042988073999936205,2000,23826,hw=colab-t4
+c1,best,ryan,cnn,best,8,frog-deer,0.791,28.97240286300007,0.041251466000062464,2000,23826,hw=colab-t4
+c1,best,ryan,cnn,best,9,dog-cat,0.631,28.645187683000017,0.0439229209999894,2000,23826,hw=colab-t4
+c1,best,ryan,cnn,best,10,ship-automobile,0.875,28.44988401599994,0.04128931499997179,2000,23826,hw=colab-t4
+c1,best,ryan,cnn,best,11,truck-automobile,0.7865,27.83357216400009,0.04099403300006088,2000,23826,hw=colab-t4
+c1,best,ryan,cnn,best,12,airplane-deer,0.8715,28.048739597999997,0.04162453500009633,2000,23826,hw=colab-t4
+c1,best,ryan,cnn,best,13,frog-dog,0.838,28.421413009000048,0.042760337000004256,2000,23826,hw=colab-t4
+c1,best,ryan,cnn,best,14,automobile-cat,0.9095,28.44709212800001,0.04208191500003977,2000,23826,hw=colab-t4
+c1,best,ryan,cnn,best,15,airplane-deer,0.9075,28.88997499100003,0.05852973899993685,2000,23826,hw=colab-t4
+c1,best,ryan,cnn,best,16,frog-horse,0.897,28.12182121400008,0.06031383900005949,2000,23826,hw=colab-t4
+c1,best,ryan,cnn,best,17,dog-bird,0.756,27.748758975999976,0.054594579999957205,2000,23826,hw=colab-t4
+c1,best,ryan,cnn,best,18,airplane-bird,0.847,28.859637889000055,0.06053379499996936,2000,23826,hw=colab-t4
+c1,best,ryan,cnn,best,19,frog-airplane,0.9295,28.142424220999942,0.05929956400007086,2000,23826,hw=colab-t4
+c1,best,ryan,cnn,best,20,bird-truck,0.921,27.79524747100004,0.05797107800003687,2000,23826,hw=colab-t4
+c1,best,ryan,cnn,best,21,automobile-cat,0.932,28.259212574000003,0.06263494500001343,2000,23826,hw=colab-t4
+c1,best,ryan,cnn,best,22,horse-frog,0.916,27.940164999000103,0.04252911599996878,2000,23826,hw=colab-t4
+c1,best,ryan,cnn,best,23,frog-dog,0.8635,28.446576943000082,0.04311415899996973,2000,23826,hw=colab-t4
+c1,best,ryan,cnn,best,24,cat-ship,0.915,28.98324436000007,0.042685818000109066,2000,23826,hw=colab-t4
+c1,best,ryan,cnn,best,25,bird-automobile,0.9165,28.775215805000016,0.041219043999944915,2000,23826,hw=colab-t4
+c1,best,ryan,cnn,best,26,dog-cat,0.651,28.465774421999868,0.041397177999897394,2000,23826,hw=colab-t4
+c1,best,ryan,cnn,best,27,airplane-ship,0.753,28.323507217000042,0.041579393999882086,2000,23826,hw=colab-t4
+c1,best,ryan,cnn,best,28,cat-truck,0.9165,28.492576247999978,0.042050947000007,2000,23826,hw=colab-t4
+c1,best,ryan,cnn,best,29,truck-cat,0.906,28.06438650599989,0.042972310999857655,2000,23826,hw=colab-t4
+c1,best,ryan,cnn,best,30,bird-cat,0.742,28.761102991000143,0.04145018400004119,2000,23826,hw=colab-t4
+c1,best,ryan,cnn,best,31,horse-bird,0.812,29.193008323999948,0.041498825999951805,2000,23826,hw=colab-t4
+c1,best,ryan,cnn,best,32,frog-dog,0.886,28.469363695000084,0.04156546000012895,2000,23826,hw=colab-t4
+c1,best,ryan,cnn,best,33,automobile-deer,0.9315,28.307076970000026,0.04088097800013202,2000,23826,hw=colab-t4
+c1,best,ryan,cnn,best,34,truck-deer,0.9155,28.95806802800007,0.05719945100008772,2000,23826,hw=colab-t4
+c1,best,ryan,cnn,best,35,automobile-dog,0.93,28.835703345000184,0.05845622800006822,2000,23826,hw=colab-t4
+c1,best,ryan,cnn,best,36,bird-dog,0.76,29.261729091999996,0.061217628000122204,2000,23826,hw=colab-t4
+c1,best,ryan,cnn,best,37,airplane-deer,0.91,29.254491860999906,0.042287502000135646,2000,23826,hw=colab-t4
+c1,best,ryan,cnn,best,38,ship-frog,0.9615,28.854322561000117,0.04198178199999347,2000,23826,hw=colab-t4
+c1,best,ryan,cnn,best,39,cat-truck,0.9055,28.819722789000025,0.04200608400014971,2000,23826,hw=colab-t4
+c1,best,ryan,cnn,best,40,frog-ship,0.9515,28.476035034000006,0.041087875999892276,2000,23826,hw=colab-t4
+c1,best,ryan,cnn,best,41,horse-dog,0.777,28.580551615999866,0.04120342099986374,2000,23826,hw=colab-t4
+c1,best,ryan,cnn,best,42,cat-airplane,0.8715,28.519738225999845,0.04209479599990118,2000,23826,hw=colab-t4
+c1,best,ryan,cnn,best,43,airplane-horse,0.9075,28.452512234000096,0.05414124699996137,2000,23826,hw=colab-t4
+c1,best,ryan,cnn,best,44,frog-horse,0.91,29.018800473000056,0.04275348400005896,2000,23826,hw=colab-t4
+c1,best,ryan,cnn,best,45,airplane-horse,0.9145,28.725568129000067,0.054246017999957985,2000,23826,hw=colab-t4
+c1,best,ryan,cnn,best,46,dog-deer,0.795,28.587626092999926,0.04149194299998271,2000,23826,hw=colab-t4
+c1,best,ryan,cnn,best,47,cat-frog,0.785,28.626725881000084,0.04302610700005971,2000,23826,hw=colab-t4
+c1,best,ryan,cnn,best,48,horse-automobile,0.921,28.554761554999914,0.043733950000159894,2000,23826,hw=colab-t4
+c1,best,ryan,cnn,best,49,horse-bird,0.8285,28.566993557999922,0.05770059999986188,2000,23826,hw=colab-t4
+c1,best,ryan,cnn,best,50,deer-automobile,0.946,28.934078507999857,0.05826267399993412,2000,23826,hw=colab-t4
+c1,fast,massimo,classical,fast,1,dog-ship,0.9275,0.07320474399989507,1.3967250549999335,2000,89,hw=colab-t4
+c1,fast,massimo,classical,fast,2,bird-airplane,0.834,0.1015470259999347,1.4108645050000632,2000,98,hw=colab-t4
+c1,fast,massimo,classical,fast,3,deer-frog,0.768,0.10290379100001701,1.3920020269999895,2000,100,hw=colab-t4
+c1,fast,massimo,classical,fast,4,ship-dog,0.9225,0.10721680000006018,1.4049392309998439,2000,85,hw=colab-t4
+c1,fast,massimo,classical,fast,5,truck-horse,0.8665,0.10387075199992069,1.407014768999943,2000,98,hw=colab-t4
+c1,fast,massimo,classical,fast,6,deer-bird,0.7105,0.10591931299995849,1.3993474330000026,2000,100,hw=colab-t4
+c1,fast,massimo,classical,fast,7,cat-deer,0.741,0.1016754760000822,1.8239494180002112,2000,98,hw=colab-t4
+c1,fast,massimo,classical,fast,8,frog-deer,0.738,0.16514180099989062,2.178284104000113,2000,97,hw=colab-t4
+c1,fast,massimo,classical,fast,9,dog-cat,0.6165,0.1683624959998724,1.8029213550000804,2000,101,hw=colab-t4
+c1,fast,massimo,classical,fast,10,ship-automobile,0.8115,0.11438550599996233,1.4168954660001418,2000,97,hw=colab-t4
+c1,fast,massimo,classical,fast,11,truck-automobile,0.7915,0.10213769799997863,1.4327816449999773,2000,101,hw=colab-t4
+c1,fast,massimo,classical,fast,12,airplane-deer,0.8665,0.1245365419999871,1.4086463369999365,2000,88,hw=colab-t4
+c1,fast,massimo,classical,fast,13,frog-dog,0.7715,0.11153806099991925,1.4150575270000445,2000,99,hw=colab-t4
+c1,fast,massimo,classical,fast,14,automobile-cat,0.8765,0.10697973900005309,1.427391868000086,2000,97,hw=colab-t4
+c1,fast,massimo,classical,fast,15,airplane-deer,0.865,0.10408181899992996,1.4589226269999926,2000,86,hw=colab-t4
+c1,fast,massimo,classical,fast,16,frog-horse,0.851,0.192388985999969,2.231489200999931,2000,101,hw=colab-t4
+c1,fast,massimo,classical,fast,17,dog-bird,0.711,0.16623129699996753,2.154792552000117,2000,101,hw=colab-t4
+c1,fast,massimo,classical,fast,18,airplane-bird,0.8165,0.11647817500011115,1.4100125029999617,2000,94,hw=colab-t4
+c1,fast,massimo,classical,fast,19,frog-airplane,0.9075,0.10145091799995498,1.3985740699999951,2000,82,hw=colab-t4
+c1,fast,massimo,classical,fast,20,bird-truck,0.894,0.1046519139999873,1.4107140529999924,2000,94,hw=colab-t4
+c1,fast,massimo,classical,fast,21,automobile-cat,0.877,0.10398775099997692,1.4628892119999364,2000,88,hw=colab-t4
+c1,fast,massimo,classical,fast,22,horse-frog,0.8645,0.1036179909999646,1.400944021999976,2000,98,hw=colab-t4
+c1,fast,massimo,classical,fast,23,frog-dog,0.7845,0.1025076779999381,1.4842360999998618,2000,97,hw=colab-t4
+c1,fast,massimo,classical,fast,24,cat-ship,0.9005,0.10496220100003484,1.8296894089999114,2000,91,hw=colab-t4
+c1,fast,massimo,classical,fast,25,bird-automobile,0.907,0.17037772399999085,2.2339095590000397,2000,93,hw=colab-t4
+c1,fast,massimo,classical,fast,26,dog-cat,0.59,0.1649202350001815,1.8583636570001545,2000,101,hw=colab-t4
+c1,fast,massimo,classical,fast,27,airplane-ship,0.7215,0.10858121100000062,1.4109147689998736,2000,99,hw=colab-t4
+c1,fast,massimo,classical,fast,28,cat-truck,0.856,0.10565431800000624,1.4686283619998903,2000,98,hw=colab-t4
+c1,fast,massimo,classical,fast,29,truck-cat,0.8715,0.10175521600012871,1.4999674850000702,2000,101,hw=colab-t4
+c1,fast,massimo,classical,fast,30,bird-cat,0.708,0.10180966300004002,1.429017862000137,2000,100,hw=colab-t4
+c1,fast,massimo,classical,fast,31,horse-bird,0.736,0.11016568299987739,1.4147576390000722,2000,100,hw=colab-t4
+c1,fast,massimo,classical,fast,32,frog-dog,0.789,0.1020913530001053,1.5162295830000403,2000,99,hw=colab-t4
+c1,fast,massimo,classical,fast,33,automobile-deer,0.9065,0.18790144800004782,2.236067200999969,2000,93,hw=colab-t4
+c1,fast,massimo,classical,fast,34,truck-deer,0.8895,0.1359686859998419,2.1701008210000055,2000,99,hw=colab-t4
+c1,fast,massimo,classical,fast,35,automobile-dog,0.9255,0.10352247999981046,1.4038843519999773,2000,87,hw=colab-t4
+c1,fast,massimo,classical,fast,36,bird-dog,0.735,0.10359156599997732,1.4209944260001066,2000,101,hw=colab-t4
+c1,fast,massimo,classical,fast,37,airplane-deer,0.8825,0.09809313300002032,1.4343269989999499,2000,88,hw=colab-t4
+c1,fast,massimo,classical,fast,38,ship-frog,0.934,0.10718771599999855,1.4113790079998125,2000,86,hw=colab-t4
+c1,fast,massimo,classical,fast,39,cat-truck,0.874,0.11028125100006037,1.4076719930001218,2000,97,hw=colab-t4
+c1,fast,massimo,classical,fast,40,frog-ship,0.9185,0.1010197440000411,1.3508997559999898,2000,86,hw=colab-t4
+c1,fast,massimo,classical,fast,41,horse-dog,0.7325,0.09704415000010158,1.8999520499999107,2000,100,hw=colab-t4
+c1,fast,massimo,classical,fast,42,cat-airplane,0.865,0.154542352000135,2.199196350999955,2000,94,hw=colab-t4
+c1,fast,massimo,classical,fast,43,airplane-horse,0.9085,0.1753123459998278,1.771377001000019,2000,89,hw=colab-t4
+c1,fast,massimo,classical,fast,44,frog-horse,0.8595,0.10222647899990989,1.4801021760001731,2000,96,hw=colab-t4
+c1,fast,massimo,classical,fast,45,airplane-horse,0.905,0.1068450530001428,1.4565250640000613,2000,87,hw=colab-t4
+c1,fast,massimo,classical,fast,46,dog-deer,0.7625,0.10820351600000322,1.4033370279998962,2000,100,hw=colab-t4
+c1,fast,massimo,classical,fast,47,cat-frog,0.7625,0.10369753999998466,1.4633917800001655,2000,99,hw=colab-t4
+c1,fast,massimo,classical,fast,48,horse-automobile,0.9175,0.107947539999941,1.4034151579999161,2000,97,hw=colab-t4
+c1,fast,massimo,classical,fast,49,horse-bird,0.7725,0.10083891900012532,1.4161765769999874,2000,101,hw=colab-t4
+c1,fast,massimo,classical,fast,50,deer-automobile,0.8955,0.13344290700001693,2.1810752890000913,2000,95,hw=colab-t4
+c2,best,massimo,frozen_features,best,1,dog-ship,1.0,0.806613470000002,2.056134942999961,2000,385,hw=colab-t4 load_s=0.4925 extract_s=0.3053
+c2,best,massimo,frozen_features,best,2,bird-airplane,0.986,0.5525880669999879,1.863757760999988,2000,385,hw=colab-t4 load_s=0.4492 extract_s=0.07772
+c2,best,massimo,frozen_features,best,3,deer-frog,0.992,0.5495725739999671,1.8752259959999265,2000,385,hw=colab-t4 load_s=0.4402 extract_s=0.07795
+c2,best,massimo,frozen_features,best,4,ship-dog,0.9995,0.5436916520000068,1.893230843999845,2000,385,hw=colab-t4 load_s=0.4356 extract_s=0.07689
+c2,best,massimo,frozen_features,best,5,truck-horse,0.997,0.8267336060000616,1.9056902419999915,2000,385,hw=colab-t4 load_s=0.6913 extract_s=0.07845
+c2,best,massimo,frozen_features,best,6,deer-bird,0.98,0.5255334869998478,1.9109313710000606,2000,385,hw=colab-t4 load_s=0.4166 extract_s=0.0786
+c2,best,massimo,frozen_features,best,7,cat-deer,0.984,0.528868712999838,1.9328579719999652,2000,385,hw=colab-t4 load_s=0.4149 extract_s=0.07787
+c2,best,massimo,frozen_features,best,8,frog-deer,0.9895,0.5740867310000795,1.9464736170000378,2000,385,hw=colab-t4 load_s=0.465 extract_s=0.07875
+c2,best,massimo,frozen_features,best,9,dog-cat,0.914,0.5281573050001498,1.9565355520001049,2000,385,hw=colab-t4 load_s=0.4172 extract_s=0.07908
+c2,best,massimo,frozen_features,best,10,ship-automobile,0.9955,0.8792058999999881,1.9741499020001356,2000,385,hw=colab-t4 load_s=0.7005 extract_s=0.08085
+c2,best,massimo,frozen_features,best,11,truck-automobile,0.9535,0.8649547770000936,1.978140016999987,2000,385,hw=colab-t4 load_s=0.6805 extract_s=0.08303
+c2,best,massimo,frozen_features,best,12,airplane-deer,0.9975,0.5310697180000261,2.003002555999956,2000,385,hw=colab-t4 load_s=0.42 extract_s=0.07977
+c2,best,massimo,frozen_features,best,13,frog-dog,0.994,0.5500082870000824,2.0183420129999377,2000,385,hw=colab-t4 load_s=0.4379 extract_s=0.08042
+c2,best,massimo,frozen_features,best,14,automobile-cat,0.9935,0.5231816439998056,2.0236211309998,2000,385,hw=colab-t4 load_s=0.4113 extract_s=0.08065
+c2,best,massimo,frozen_features,best,15,airplane-deer,0.9965,0.5506466589999945,2.0339625799999794,2000,385,hw=colab-t4 load_s=0.4376 extract_s=0.08159
+c2,best,massimo,frozen_features,best,16,frog-horse,0.9975,0.871828227000151,2.011776241000007,2000,385,hw=colab-t4 load_s=0.6882 extract_s=0.08125
+c2,best,massimo,frozen_features,best,17,dog-bird,0.9855,0.5677967519998219,2.002949359000013,2000,385,hw=colab-t4 load_s=0.4559 extract_s=0.07963
+c2,best,massimo,frozen_features,best,18,airplane-bird,0.987,0.5242113430001609,1.9910538670001188,2000,385,hw=colab-t4 load_s=0.4137 extract_s=0.07924
+c2,best,massimo,frozen_features,best,19,frog-airplane,0.9955,0.532318418000159,1.9831788270000743,2000,385,hw=colab-t4 load_s=0.421 extract_s=0.07936
+c2,best,massimo,frozen_features,best,20,bird-truck,0.999,0.5547163999999611,1.9696995679998963,2000,385,hw=colab-t4 load_s=0.4444 extract_s=0.0788
+c2,best,massimo,frozen_features,best,21,automobile-cat,0.9965,0.8320752030001586,1.9482879119998415,2000,385,hw=colab-t4 load_s=0.6488 extract_s=0.08052
+c2,best,massimo,frozen_features,best,22,horse-frog,0.9955,0.8236229649999132,1.9377768190001916,2000,385,hw=colab-t4 load_s=0.7146 extract_s=0.07946
+c2,best,massimo,frozen_features,best,23,frog-dog,0.9925,0.5236821180001243,1.9328430240000216,2000,385,hw=colab-t4 load_s=0.415 extract_s=0.07802
+c2,best,massimo,frozen_features,best,24,cat-ship,0.997,0.5753452400001606,1.912837841000055,2000,385,hw=colab-t4 load_s=0.4646 extract_s=0.07866
+c2,best,massimo,frozen_features,best,25,bird-automobile,0.999,0.5459647809998387,1.9147981829999026,2000,385,hw=colab-t4 load_s=0.4344 extract_s=0.07996
+c2,best,massimo,frozen_features,best,26,dog-cat,0.9315,0.563537598000039,1.9135571290000826,2000,385,hw=colab-t4 load_s=0.4544 extract_s=0.07819
+c2,best,massimo,frozen_features,best,27,airplane-ship,0.977,0.8882957340001667,1.897732410000117,2000,385,hw=colab-t4 load_s=0.6784 extract_s=0.08108
+c2,best,massimo,frozen_features,best,28,cat-truck,0.9955,0.5396984290000546,1.8994332689999283,2000,385,hw=colab-t4 load_s=0.4319 extract_s=0.07616
+c2,best,massimo,frozen_features,best,29,truck-cat,0.995,0.5530016570000953,1.9037467470000138,2000,385,hw=colab-t4 load_s=0.4442 extract_s=0.07743
+c2,best,massimo,frozen_features,best,30,bird-cat,0.983,0.5275738570001067,1.8974197689999528,2000,385,hw=colab-t4 load_s=0.4206 extract_s=0.07585
+c2,best,massimo,frozen_features,best,31,horse-bird,0.992,0.5561531860000741,1.8970636859999104,2000,385,hw=colab-t4 load_s=0.4479 extract_s=0.07661
+c2,best,massimo,frozen_features,best,32,frog-dog,0.993,0.8449780420000934,1.9053228870000112,2000,385,hw=colab-t4 load_s=0.6793 extract_s=0.07588
+c2,best,massimo,frozen_features,best,33,automobile-deer,0.9975,0.7522462849999556,1.8847525129999667,2000,385,hw=colab-t4 load_s=0.6195 extract_s=0.07887
+c2,best,massimo,frozen_features,best,34,truck-deer,0.998,0.5254551520001769,1.8933381350000218,2000,385,hw=colab-t4 load_s=0.4111 extract_s=0.07788
+c2,best,massimo,frozen_features,best,35,automobile-dog,0.998,0.5392031729998052,1.901076109999849,2000,385,hw=colab-t4 load_s=0.4316 extract_s=0.07633
+c2,best,massimo,frozen_features,best,36,bird-dog,0.99,0.5354828970000653,1.9068227430000206,2000,385,hw=colab-t4 load_s=0.4278 extract_s=0.07681
+c2,best,massimo,frozen_features,best,37,airplane-deer,0.9965,0.529732316000036,1.9024807179998788,2000,385,hw=colab-t4 load_s=0.4224 extract_s=0.07758
+c2,best,massimo,frozen_features,best,38,ship-frog,0.998,0.8211565399999472,1.9065725630000543,2000,385,hw=colab-t4 load_s=0.6678 extract_s=0.0771
+c2,best,massimo,frozen_features,best,39,cat-truck,0.9945,0.5778206729999056,1.9098408970000946,2000,385,hw=colab-t4 load_s=0.4605 extract_s=0.07763
+c2,best,massimo,frozen_features,best,40,frog-ship,0.9975,0.5240265939999063,1.926701709000099,2000,385,hw=colab-t4 load_s=0.4175 extract_s=0.07779
+c2,best,massimo,frozen_features,best,41,horse-dog,0.988,0.5465841850000288,1.93284483299999,2000,385,hw=colab-t4 load_s=0.4385 extract_s=0.07771
+c2,best,massimo,frozen_features,best,42,cat-airplane,0.9905,0.5453712020000694,1.9336149049997857,2000,385,hw=colab-t4 load_s=0.4351 extract_s=0.07849
+c2,best,massimo,frozen_features,best,43,airplane-horse,0.991,0.7293784850000975,1.941559553999923,2000,385,hw=colab-t4 load_s=0.6118 extract_s=0.07846
+c2,best,massimo,frozen_features,best,44,frog-horse,0.9965,0.8071293319999313,1.9430855989999145,2000,385,hw=colab-t4 load_s=0.6288 extract_s=0.07775
+c2,best,massimo,frozen_features,best,45,airplane-horse,0.994,0.5411397660000148,1.9548006980000991,2000,385,hw=colab-t4 load_s=0.4301 extract_s=0.07894
+c2,best,massimo,frozen_features,best,46,dog-deer,0.988,0.5812306259999787,1.9475181280001834,2000,385,hw=colab-t4 load_s=0.4682 extract_s=0.08143
+c2,best,massimo,frozen_features,best,47,cat-frog,0.985,0.5335715979999804,1.9547460790001878,2000,385,hw=colab-t4 load_s=0.4234 extract_s=0.07867
+c2,best,massimo,frozen_features,best,48,horse-automobile,0.9995,0.5566405969998414,1.9557188590001715,2000,385,hw=colab-t4 load_s=0.4443 extract_s=0.08164
+c2,best,massimo,frozen_features,best,49,horse-bird,0.9915,0.8591023250000944,1.9555605529999411,2000,385,hw=colab-t4 load_s=0.6731 extract_s=0.07874
+c2,best,massimo,frozen_features,best,50,deer-automobile,0.9975,0.6079202979999536,1.9555825529998856,2000,385,hw=colab-t4 load_s=0.4987 extract_s=0.07803
+c2,fast,massimo,frozen_features,fast,1,dog-ship,0.997,0.27176275300007546,1.0586125650002032,2000,193,hw=colab-t4 load_s=0.1706 extract_s=0.09552
+c2,fast,massimo,frozen_features,fast,2,bird-airplane,0.979,0.17240108999999393,0.9302722810000432,2000,193,hw=colab-t4 load_s=0.1221 extract_s=0.03627
+c2,fast,massimo,frozen_features,fast,3,deer-frog,0.974,0.1915428059999158,0.919340474999899,2000,193,hw=colab-t4 load_s=0.1244 extract_s=0.03706
+c2,fast,massimo,frozen_features,fast,4,ship-dog,0.997,0.1822072699999353,0.921352909999996,2000,193,hw=colab-t4 load_s=0.1171 extract_s=0.03593
+c2,fast,massimo,frozen_features,fast,5,truck-horse,0.992,0.1825803920000908,0.9233964459999697,2000,193,hw=colab-t4 load_s=0.1174 extract_s=0.03566
+c2,fast,massimo,frozen_features,fast,6,deer-bird,0.951,0.19069661499997892,0.9212433249999776,2000,193,hw=colab-t4 load_s=0.1251 extract_s=0.03658
+c2,fast,massimo,frozen_features,fast,7,cat-deer,0.9675,0.2691735719999997,0.9391687160000401,2000,193,hw=colab-t4 load_s=0.1964 extract_s=0.03665
+c2,fast,massimo,frozen_features,fast,8,frog-deer,0.967,0.2893138279998766,0.9224279999998544,2000,193,hw=colab-t4 load_s=0.2125 extract_s=0.03779
+c2,fast,massimo,frozen_features,fast,9,dog-cat,0.883,0.2527082199999313,0.9332140760000129,2000,193,hw=colab-t4 load_s=0.187 extract_s=0.0369
+c2,fast,massimo,frozen_features,fast,10,ship-automobile,0.988,0.2700218530001166,0.9191008689999762,2000,193,hw=colab-t4 load_s=0.2042 extract_s=0.03661
+c2,fast,massimo,frozen_features,fast,11,truck-automobile,0.9325,0.18075494800018532,0.9189064270001381,2000,193,hw=colab-t4 load_s=0.1166 extract_s=0.03584
+c2,fast,massimo,frozen_features,fast,12,airplane-deer,0.987,0.18742666599996483,0.9168713480000861,2000,193,hw=colab-t4 load_s=0.1227 extract_s=0.03579
+c2,fast,massimo,frozen_features,fast,13,frog-dog,0.987,0.18490144199995484,0.9188032740000835,2000,193,hw=colab-t4 load_s=0.1202 extract_s=0.03659
+c2,fast,massimo,frozen_features,fast,14,automobile-cat,0.9905,0.1846593220000159,0.9166379509999842,2000,193,hw=colab-t4 load_s=0.1194 extract_s=0.03663
+c2,fast,massimo,frozen_features,fast,15,airplane-deer,0.992,0.187275598000042,0.9173438510001688,2000,193,hw=colab-t4 load_s=0.1214 extract_s=0.03671
+c2,fast,massimo,frozen_features,fast,16,frog-horse,0.99,0.19940610200001174,0.9199041610002041,2000,193,hw=colab-t4 load_s=0.1326 extract_s=0.03692
+c2,fast,massimo,frozen_features,fast,17,dog-bird,0.977,0.19730420699988827,0.9149352619999718,2000,193,hw=colab-t4 load_s=0.1332 extract_s=0.03581
+c2,fast,massimo,frozen_features,fast,18,airplane-bird,0.97,0.21401649900008124,0.9089934749999884,2000,193,hw=colab-t4 load_s=0.123 extract_s=0.03585
+c2,fast,massimo,frozen_features,fast,19,frog-airplane,0.9915,0.24529517900009523,0.9190933219999806,2000,193,hw=colab-t4 load_s=0.1746 extract_s=0.03733
+c2,fast,massimo,frozen_features,fast,20,bird-truck,0.9925,0.2848269319999872,0.9257811919999313,2000,193,hw=colab-t4 load_s=0.1862 extract_s=0.03862
+c2,fast,massimo,frozen_features,fast,21,automobile-cat,0.9945,0.30516281900008835,0.9230929739999283,2000,193,hw=colab-t4 load_s=0.1954 extract_s=0.03891
+c2,fast,massimo,frozen_features,fast,22,horse-frog,0.992,0.3282336669999495,0.9199876530001347,2000,193,hw=colab-t4 load_s=0.217 extract_s=0.03859
+c2,fast,massimo,frozen_features,fast,23,frog-dog,0.9835,0.19093251399999644,0.9127286830000685,2000,193,hw=colab-t4 load_s=0.1245 extract_s=0.03687
+c2,fast,massimo,frozen_features,fast,24,cat-ship,0.994,0.18903862399997706,0.916496337999888,2000,193,hw=colab-t4 load_s=0.1234 extract_s=0.03641
+c2,fast,massimo,frozen_features,fast,25,bird-automobile,0.996,0.18739775099993494,0.9127436429998852,2000,193,hw=colab-t4 load_s=0.1224 extract_s=0.0364
+c2,fast,massimo,frozen_features,fast,26,dog-cat,0.8845,0.1877106739998453,0.9193662479999603,2000,193,hw=colab-t4 load_s=0.1229 extract_s=0.03645
+c2,fast,massimo,frozen_features,fast,27,airplane-ship,0.954,0.19338123299985455,0.9185648279999441,2000,193,hw=colab-t4 load_s=0.1296 extract_s=0.03609
+c2,fast,massimo,frozen_features,fast,28,cat-truck,0.9905,0.18662737099998594,0.9207412639998438,2000,193,hw=colab-t4 load_s=0.1217 extract_s=0.03661
+c2,fast,massimo,frozen_features,fast,29,truck-cat,0.99,0.19693098600009762,0.9154708419998769,2000,193,hw=colab-t4 load_s=0.1271 extract_s=0.0359
+c2,fast,massimo,frozen_features,fast,30,bird-cat,0.9545,0.1994011369999953,0.9168011889998979,2000,193,hw=colab-t4 load_s=0.1318 extract_s=0.03683
+c2,fast,massimo,frozen_features,fast,31,horse-bird,0.982,0.21021179500007747,0.9276828119998299,2000,193,hw=colab-t4 load_s=0.145 extract_s=0.03636
+c2,fast,massimo,frozen_features,fast,32,frog-dog,0.984,0.2774404179999692,0.9260793410001043,2000,193,hw=colab-t4 load_s=0.2081 extract_s=0.03975
+c2,fast,massimo,frozen_features,fast,33,automobile-deer,0.996,0.30697400500002914,0.9188210099998741,2000,193,hw=colab-t4 load_s=0.2036 extract_s=0.0385
+c2,fast,massimo,frozen_features,fast,34,truck-deer,0.995,0.28819210500000736,0.9242844909999803,2000,193,hw=colab-t4 load_s=0.1871 extract_s=0.03692
+c2,fast,massimo,frozen_features,fast,35,automobile-dog,0.996,0.1864600320000136,0.912735899000154,2000,193,hw=colab-t4 load_s=0.1215 extract_s=0.03587
+c2,fast,massimo,frozen_features,fast,36,bird-dog,0.9725,0.19261445300003288,0.9144467160001568,2000,193,hw=colab-t4 load_s=0.1292 extract_s=0.03615
+c2,fast,massimo,frozen_features,fast,37,airplane-deer,0.989,0.1861111749999509,0.91567393299988,2000,193,hw=colab-t4 load_s=0.1219 extract_s=0.03672
+c2,fast,massimo,frozen_features,fast,38,ship-frog,0.9965,0.1963940549999279,0.9139809710000009,2000,193,hw=colab-t4 load_s=0.1295 extract_s=0.03664
+c2,fast,massimo,frozen_features,fast,39,cat-truck,0.9905,0.19158498599995255,0.9157144460000382,2000,193,hw=colab-t4 load_s=0.1281 extract_s=0.03617
+c2,fast,massimo,frozen_features,fast,40,frog-ship,0.9965,0.19115926500012392,0.9149144319999323,2000,193,hw=colab-t4 load_s=0.1257 extract_s=0.03661
+c2,fast,massimo,frozen_features,fast,41,horse-dog,0.965,0.1906697780000286,0.9145772130000296,2000,193,hw=colab-t4 load_s=0.1231 extract_s=0.03704
+c2,fast,massimo,frozen_features,fast,42,cat-airplane,0.9845,0.20043346599982215,0.9112994079998771,2000,193,hw=colab-t4 load_s=0.1339 extract_s=0.03681
+c2,fast,massimo,frozen_features,fast,43,airplane-horse,0.9865,0.21105629600015163,0.9207683020001696,2000,193,hw=colab-t4 load_s=0.1446 extract_s=0.03658
+c2,fast,massimo,frozen_features,fast,44,frog-horse,0.99,0.2855760369998279,0.9279885280002418,2000,193,hw=colab-t4 load_s=0.2158 extract_s=0.03768
+c2,fast,massimo,frozen_features,fast,45,airplane-horse,0.99,0.27574981899988416,0.9171512089997123,2000,193,hw=colab-t4 load_s=0.1904 extract_s=0.03737
+c2,fast,massimo,frozen_features,fast,46,dog-deer,0.972,0.2533638449999671,0.9280048050000005,2000,193,hw=colab-t4 load_s=0.1884 extract_s=0.03654
+c2,fast,massimo,frozen_features,fast,47,cat-frog,0.961,0.274302988999807,0.9181912869998996,2000,193,hw=colab-t4 load_s=0.1997 extract_s=0.03818
+c2,fast,massimo,frozen_features,fast,48,horse-automobile,0.9955,0.19273254899962922,0.9154160920002141,2000,193,hw=colab-t4 load_s=0.1263 extract_s=0.03657
+c2,fast,massimo,frozen_features,fast,49,horse-bird,0.9775,0.18750789200021245,0.9111819210002068,2000,193,hw=colab-t4 load_s=0.1204 extract_s=0.03819
+c2,fast,massimo,frozen_features,fast,50,deer-automobile,0.9975,0.19216626199977327,0.9128784539998378,2000,193,hw=colab-t4 load_s=0.127 extract_s=0.03691
