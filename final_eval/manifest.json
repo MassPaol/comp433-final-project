@@ -1,0 +1,913 @@
+{
+  "course": "COMP 433",
+  "year": 2026,
+  "version": "2026-12-04",
+  "instances": [
+    {
+      "instance": 1,
+      "seed": 202600,
+      "classes_original": [
+        5,
+        8
+      ],
+      "class_names": [
+        "dog",
+        "ship"
+      ],
+      "label_mapping": {
+        "5": 0,
+        "8": 1
+      },
+      "train_source": "CIFAR10(train=True)",
+      "test_source": "CIFAR10(train=False)"
+    },
+    {
+      "instance": 2,
+      "seed": 202601,
+      "classes_original": [
+        2,
+        0
+      ],
+      "class_names": [
+        "bird",
+        "airplane"
+      ],
+      "label_mapping": {
+        "2": 0,
+        "0": 1
+      },
+      "train_source": "CIFAR10(train=True)",
+      "test_source": "CIFAR10(train=False)"
+    },
+    {
+      "instance": 3,
+      "seed": 202602,
+      "classes_original": [
+        4,
+        6
+      ],
+      "class_names": [
+        "deer",
+        "frog"
+      ],
+      "label_mapping": {
+        "4": 0,
+        "6": 1
+      },
+      "train_source": "CIFAR10(train=True)",
+      "test_source": "CIFAR10(train=False)"
+    },
+    {
+      "instance": 4,
+      "seed": 202603,
+      "classes_original": [
+        8,
+        5
+      ],
+      "class_names": [
+        "ship",
+        "dog"
+      ],
+      "label_mapping": {
+        "8": 0,
+        "5": 1
+      },
+      "train_source": "CIFAR10(train=True)",
+      "test_source": "CIFAR10(train=False)"
+    },
+    {
+      "instance": 5,
+      "seed": 202604,
+      "classes_original": [
+        9,
+        7
+      ],
+      "class_names": [
+        "truck",
+        "horse"
+      ],
+      "label_mapping": {
+        "9": 0,
+        "7": 1
+      },
+      "train_source": "CIFAR10(train=True)",
+      "test_source": "CIFAR10(train=False)"
+    },
+    {
+      "instance": 6,
+      "seed": 202605,
+      "classes_original": [
+        4,
+        2
+      ],
+      "class_names": [
+        "deer",
+        "bird"
+      ],
+      "label_mapping": {
+        "4": 0,
+        "2": 1
+      },
+      "train_source": "CIFAR10(train=True)",
+      "test_source": "CIFAR10(train=False)"
+    },
+    {
+      "instance": 7,
+      "seed": 202606,
+      "classes_original": [
+        3,
+        4
+      ],
+      "class_names": [
+        "cat",
+        "deer"
+      ],
+      "label_mapping": {
+        "3": 0,
+        "4": 1
+      },
+      "train_source": "CIFAR10(train=True)",
+      "test_source": "CIFAR10(train=False)"
+    },
+    {
+      "instance": 8,
+      "seed": 202607,
+      "classes_original": [
+        6,
+        4
+      ],
+      "class_names": [
+        "frog",
+        "deer"
+      ],
+      "label_mapping": {
+        "6": 0,
+        "4": 1
+      },
+      "train_source": "CIFAR10(train=True)",
+      "test_source": "CIFAR10(train=False)"
+    },
+    {
+      "instance": 9,
+      "seed": 202608,
+      "classes_original": [
+        5,
+        3
+      ],
+      "class_names": [
+        "dog",
+        "cat"
+      ],
+      "label_mapping": {
+        "5": 0,
+        "3": 1
+      },
+      "train_source": "CIFAR10(train=True)",
+      "test_source": "CIFAR10(train=False)"
+    },
+    {
+      "instance": 10,
+      "seed": 202609,
+      "classes_original": [
+        8,
+        1
+      ],
+      "class_names": [
+        "ship",
+        "automobile"
+      ],
+      "label_mapping": {
+        "8": 0,
+        "1": 1
+      },
+      "train_source": "CIFAR10(train=True)",
+      "test_source": "CIFAR10(train=False)"
+    },
+    {
+      "instance": 11,
+      "seed": 202610,
+      "classes_original": [
+        9,
+        1
+      ],
+      "class_names": [
+        "truck",
+        "automobile"
+      ],
+      "label_mapping": {
+        "9": 0,
+        "1": 1
+      },
+      "train_source": "CIFAR10(train=True)",
+      "test_source": "CIFAR10(train=False)"
+    },
+    {
+      "instance": 12,
+      "seed": 202611,
+      "classes_original": [
+        0,
+        4
+      ],
+      "class_names": [
+        "airplane",
+        "deer"
+      ],
+      "label_mapping": {
+        "0": 0,
+        "4": 1
+      },
+      "train_source": "CIFAR10(train=True)",
+      "test_source": "CIFAR10(train=False)"
+    },
+    {
+      "instance": 13,
+      "seed": 202612,
+      "classes_original": [
+        6,
+        5
+      ],
+      "class_names": [
+        "frog",
+        "dog"
+      ],
+      "label_mapping": {
+        "6": 0,
+        "5": 1
+      },
+      "train_source": "CIFAR10(train=True)",
+      "test_source": "CIFAR10(train=False)"
+    },
+    {
+      "instance": 14,
+      "seed": 202613,
+      "classes_original": [
+        1,
+        3
+      ],
+      "class_names": [
+        "automobile",
+        "cat"
+      ],
+      "label_mapping": {
+        "1": 0,
+        "3": 1
+      },
+      "train_source": "CIFAR10(train=True)",
+      "test_source": "CIFAR10(train=False)"
+    },
+    {
+      "instance": 15,
+      "seed": 202614,
+      "classes_original": [
+        0,
+        4
+      ],
+      "class_names": [
+        "airplane",
+        "deer"
+      ],
+      "label_mapping": {
+        "0": 0,
+        "4": 1
+      },
+      "train_source": "CIFAR10(train=True)",
+      "test_source": "CIFAR10(train=False)"
+    },
+    {
+      "instance": 16,
+      "seed": 202615,
+      "classes_original": [
+        6,
+        7
+      ],
+      "class_names": [
+        "frog",
+        "horse"
+      ],
+      "label_mapping": {
+        "6": 0,
+        "7": 1
+      },
+      "train_source": "CIFAR10(train=True)",
+      "test_source": "CIFAR10(train=False)"
+    },
+    {
+      "instance": 17,
+      "seed": 202616,
+      "classes_original": [
+        5,
+        2
+      ],
+      "class_names": [
+        "dog",
+        "bird"
+      ],
+      "label_mapping": {
+        "5": 0,
+        "2": 1
+      },
+      "train_source": "CIFAR10(train=True)",
+      "test_source": "CIFAR10(train=False)"
+    },
+    {
+      "instance": 18,
+      "seed": 202617,
+      "classes_original": [
+        0,
+        2
+      ],
+      "class_names": [
+        "airplane",
+        "bird"
+      ],
+      "label_mapping": {
+        "0": 0,
+        "2": 1
+      },
+      "train_source": "CIFAR10(train=True)",
+      "test_source": "CIFAR10(train=False)"
+    },
+    {
+      "instance": 19,
+      "seed": 202618,
+      "classes_original": [
+        6,
+        0
+      ],
+      "class_names": [
+        "frog",
+        "airplane"
+      ],
+      "label_mapping": {
+        "6": 0,
+        "0": 1
+      },
+      "train_source": "CIFAR10(train=True)",
+      "test_source": "CIFAR10(train=False)"
+    },
+    {
+      "instance": 20,
+      "seed": 202619,
+      "classes_original": [
+        2,
+        9
+      ],
+      "class_names": [
+        "bird",
+        "truck"
+      ],
+      "label_mapping": {
+        "2": 0,
+        "9": 1
+      },
+      "train_source": "CIFAR10(train=True)",
+      "test_source": "CIFAR10(train=False)"
+    },
+    {
+      "instance": 21,
+      "seed": 202620,
+      "classes_original": [
+        1,
+        3
+      ],
+      "class_names": [
+        "automobile",
+        "cat"
+      ],
+      "label_mapping": {
+        "1": 0,
+        "3": 1
+      },
+      "train_source": "CIFAR10(train=True)",
+      "test_source": "CIFAR10(train=False)"
+    },
+    {
+      "instance": 22,
+      "seed": 202621,
+      "classes_original": [
+        7,
+        6
+      ],
+      "class_names": [
+        "horse",
+        "frog"
+      ],
+      "label_mapping": {
+        "7": 0,
+        "6": 1
+      },
+      "train_source": "CIFAR10(train=True)",
+      "test_source": "CIFAR10(train=False)"
+    },
+    {
+      "instance": 23,
+      "seed": 202622,
+      "classes_original": [
+        6,
+        5
+      ],
+      "class_names": [
+        "frog",
+        "dog"
+      ],
+      "label_mapping": {
+        "6": 0,
+        "5": 1
+      },
+      "train_source": "CIFAR10(train=True)",
+      "test_source": "CIFAR10(train=False)"
+    },
+    {
+      "instance": 24,
+      "seed": 202623,
+      "classes_original": [
+        3,
+        8
+      ],
+      "class_names": [
+        "cat",
+        "ship"
+      ],
+      "label_mapping": {
+        "3": 0,
+        "8": 1
+      },
+      "train_source": "CIFAR10(train=True)",
+      "test_source": "CIFAR10(train=False)"
+    },
+    {
+      "instance": 25,
+      "seed": 202624,
+      "classes_original": [
+        2,
+        1
+      ],
+      "class_names": [
+        "bird",
+        "automobile"
+      ],
+      "label_mapping": {
+        "2": 0,
+        "1": 1
+      },
+      "train_source": "CIFAR10(train=True)",
+      "test_source": "CIFAR10(train=False)"
+    },
+    {
+      "instance": 26,
+      "seed": 202625,
+      "classes_original": [
+        5,
+        3
+      ],
+      "class_names": [
+        "dog",
+        "cat"
+      ],
+      "label_mapping": {
+        "5": 0,
+        "3": 1
+      },
+      "train_source": "CIFAR10(train=True)",
+      "test_source": "CIFAR10(train=False)"
+    },
+    {
+      "instance": 27,
+      "seed": 202626,
+      "classes_original": [
+        0,
+        8
+      ],
+      "class_names": [
+        "airplane",
+        "ship"
+      ],
+      "label_mapping": {
+        "0": 0,
+        "8": 1
+      },
+      "train_source": "CIFAR10(train=True)",
+      "test_source": "CIFAR10(train=False)"
+    },
+    {
+      "instance": 28,
+      "seed": 202627,
+      "classes_original": [
+        3,
+        9
+      ],
+      "class_names": [
+        "cat",
+        "truck"
+      ],
+      "label_mapping": {
+        "3": 0,
+        "9": 1
+      },
+      "train_source": "CIFAR10(train=True)",
+      "test_source": "CIFAR10(train=False)"
+    },
+    {
+      "instance": 29,
+      "seed": 202628,
+      "classes_original": [
+        9,
+        3
+      ],
+      "class_names": [
+        "truck",
+        "cat"
+      ],
+      "label_mapping": {
+        "9": 0,
+        "3": 1
+      },
+      "train_source": "CIFAR10(train=True)",
+      "test_source": "CIFAR10(train=False)"
+    },
+    {
+      "instance": 30,
+      "seed": 202629,
+      "classes_original": [
+        2,
+        3
+      ],
+      "class_names": [
+        "bird",
+        "cat"
+      ],
+      "label_mapping": {
+        "2": 0,
+        "3": 1
+      },
+      "train_source": "CIFAR10(train=True)",
+      "test_source": "CIFAR10(train=False)"
+    },
+    {
+      "instance": 31,
+      "seed": 202630,
+      "classes_original": [
+        7,
+        2
+      ],
+      "class_names": [
+        "horse",
+        "bird"
+      ],
+      "label_mapping": {
+        "7": 0,
+        "2": 1
+      },
+      "train_source": "CIFAR10(train=True)",
+      "test_source": "CIFAR10(train=False)"
+    },
+    {
+      "instance": 32,
+      "seed": 202631,
+      "classes_original": [
+        6,
+        5
+      ],
+      "class_names": [
+        "frog",
+        "dog"
+      ],
+      "label_mapping": {
+        "6": 0,
+        "5": 1
+      },
+      "train_source": "CIFAR10(train=True)",
+      "test_source": "CIFAR10(train=False)"
+    },
+    {
+      "instance": 33,
+      "seed": 202632,
+      "classes_original": [
+        1,
+        4
+      ],
+      "class_names": [
+        "automobile",
+        "deer"
+      ],
+      "label_mapping": {
+        "1": 0,
+        "4": 1
+      },
+      "train_source": "CIFAR10(train=True)",
+      "test_source": "CIFAR10(train=False)"
+    },
+    {
+      "instance": 34,
+      "seed": 202633,
+      "classes_original": [
+        9,
+        4
+      ],
+      "class_names": [
+        "truck",
+        "deer"
+      ],
+      "label_mapping": {
+        "9": 0,
+        "4": 1
+      },
+      "train_source": "CIFAR10(train=True)",
+      "test_source": "CIFAR10(train=False)"
+    },
+    {
+      "instance": 35,
+      "seed": 202634,
+      "classes_original": [
+        1,
+        5
+      ],
+      "class_names": [
+        "automobile",
+        "dog"
+      ],
+      "label_mapping": {
+        "1": 0,
+        "5": 1
+      },
+      "train_source": "CIFAR10(train=True)",
+      "test_source": "CIFAR10(train=False)"
+    },
+    {
+      "instance": 36,
+      "seed": 202635,
+      "classes_original": [
+        2,
+        5
+      ],
+      "class_names": [
+        "bird",
+        "dog"
+      ],
+      "label_mapping": {
+        "2": 0,
+        "5": 1
+      },
+      "train_source": "CIFAR10(train=True)",
+      "test_source": "CIFAR10(train=False)"
+    },
+    {
+      "instance": 37,
+      "seed": 202636,
+      "classes_original": [
+        0,
+        4
+      ],
+      "class_names": [
+        "airplane",
+        "deer"
+      ],
+      "label_mapping": {
+        "0": 0,
+        "4": 1
+      },
+      "train_source": "CIFAR10(train=True)",
+      "test_source": "CIFAR10(train=False)"
+    },
+    {
+      "instance": 38,
+      "seed": 202637,
+      "classes_original": [
+        8,
+        6
+      ],
+      "class_names": [
+        "ship",
+        "frog"
+      ],
+      "label_mapping": {
+        "8": 0,
+        "6": 1
+      },
+      "train_source": "CIFAR10(train=True)",
+      "test_source": "CIFAR10(train=False)"
+    },
+    {
+      "instance": 39,
+      "seed": 202638,
+      "classes_original": [
+        3,
+        9
+      ],
+      "class_names": [
+        "cat",
+        "truck"
+      ],
+      "label_mapping": {
+        "3": 0,
+        "9": 1
+      },
+      "train_source": "CIFAR10(train=True)",
+      "test_source": "CIFAR10(train=False)"
+    },
+    {
+      "instance": 40,
+      "seed": 202639,
+      "classes_original": [
+        6,
+        8
+      ],
+      "class_names": [
+        "frog",
+        "ship"
+      ],
+      "label_mapping": {
+        "6": 0,
+        "8": 1
+      },
+      "train_source": "CIFAR10(train=True)",
+      "test_source": "CIFAR10(train=False)"
+    },
+    {
+      "instance": 41,
+      "seed": 202640,
+      "classes_original": [
+        7,
+        5
+      ],
+      "class_names": [
+        "horse",
+        "dog"
+      ],
+      "label_mapping": {
+        "7": 0,
+        "5": 1
+      },
+      "train_source": "CIFAR10(train=True)",
+      "test_source": "CIFAR10(train=False)"
+    },
+    {
+      "instance": 42,
+      "seed": 202641,
+      "classes_original": [
+        3,
+        0
+      ],
+      "class_names": [
+        "cat",
+        "airplane"
+      ],
+      "label_mapping": {
+        "3": 0,
+        "0": 1
+      },
+      "train_source": "CIFAR10(train=True)",
+      "test_source": "CIFAR10(train=False)"
+    },
+    {
+      "instance": 43,
+      "seed": 202642,
+      "classes_original": [
+        0,
+        7
+      ],
+      "class_names": [
+        "airplane",
+        "horse"
+      ],
+      "label_mapping": {
+        "0": 0,
+        "7": 1
+      },
+      "train_source": "CIFAR10(train=True)",
+      "test_source": "CIFAR10(train=False)"
+    },
+    {
+      "instance": 44,
+      "seed": 202643,
+      "classes_original": [
+        6,
+        7
+      ],
+      "class_names": [
+        "frog",
+        "horse"
+      ],
+      "label_mapping": {
+        "6": 0,
+        "7": 1
+      },
+      "train_source": "CIFAR10(train=True)",
+      "test_source": "CIFAR10(train=False)"
+    },
+    {
+      "instance": 45,
+      "seed": 202644,
+      "classes_original": [
+        0,
+        7
+      ],
+      "class_names": [
+        "airplane",
+        "horse"
+      ],
+      "label_mapping": {
+        "0": 0,
+        "7": 1
+      },
+      "train_source": "CIFAR10(train=True)",
+      "test_source": "CIFAR10(train=False)"
+    },
+    {
+      "instance": 46,
+      "seed": 202645,
+      "classes_original": [
+        5,
+        4
+      ],
+      "class_names": [
+        "dog",
+        "deer"
+      ],
+      "label_mapping": {
+        "5": 0,
+        "4": 1
+      },
+      "train_source": "CIFAR10(train=True)",
+      "test_source": "CIFAR10(train=False)"
+    },
+    {
+      "instance": 47,
+      "seed": 202646,
+      "classes_original": [
+        3,
+        6
+      ],
+      "class_names": [
+        "cat",
+        "frog"
+      ],
+      "label_mapping": {
+        "3": 0,
+        "6": 1
+      },
+      "train_source": "CIFAR10(train=True)",
+      "test_source": "CIFAR10(train=False)"
+    },
+    {
+      "instance": 48,
+      "seed": 202647,
+      "classes_original": [
+        7,
+        1
+      ],
+      "class_names": [
+        "horse",
+        "automobile"
+      ],
+      "label_mapping": {
+        "7": 0,
+        "1": 1
+      },
+      "train_source": "CIFAR10(train=True)",
+      "test_source": "CIFAR10(train=False)"
+    },
+    {
+      "instance": 49,
+      "seed": 202648,
+      "classes_original": [
+        7,
+        2
+      ],
+      "class_names": [
+        "horse",
+        "bird"
+      ],
+      "label_mapping": {
+        "7": 0,
+        "2": 1
+      },
+      "train_source": "CIFAR10(train=True)",
+      "test_source": "CIFAR10(train=False)"
+    },
+    {
+      "instance": 50,
+      "seed": 202649,
+      "classes_original": [
+        4,
+        1
+      ],
+      "class_names": [
+        "deer",
+        "automobile"
+      ],
+      "label_mapping": {
+        "4": 0,
+        "1": 1
+      },
+      "train_source": "CIFAR10(train=True)",
+      "test_source": "CIFAR10(train=False)"
+    }
+  ],
+  "n_instances": 50,
+  "train_examples_per_class": 50,
+  "test_examples_per_class": 1000,
+  "index_convention": "Zero-based torchvision CIFAR10 indices; train and test indices refer to different official dataset partitions.",
+  "dataset_archive_md5": "c58f30108f718f92721af3b95e74349a",
+  "dataset_archive_sha256": "6d958be074577803d12ecdefd02955f39262c83c16fe9348329d7fe0b5c001ce"
+}
